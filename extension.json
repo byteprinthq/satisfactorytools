@@ -1,0 +1,20 @@
+{
+  "id": "satisfactorytools",
+  "name": "Tools for Satisfactory",
+  "version": "1.0.0",
+  "author": "Zrzur",
+  "license": "PolyForm-Perimeter-1.0.0",
+  "icon": "art/icon.png",
+  "description": "Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API.",
+  "provider": "ToolsforSatisfactory\\ToolsforSatisfactoryProvider",
+  "autoload": { "ToolsforSatisfactory\\": "php/" },
+  "requires": { "panel": "^2.0", "php": "^8.3", "sdk": "^2.0" },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "prefix": "satfx",
+    "screens": [
+      { "id": "main", "area": "server", "path": "satisfactorytools", "permission": ["ext.satisfactorytools.view"], "nav": { "label": "Tools for Satisfactory", "icon": "factory", "order": 46 }, "when": { "runtime": true } }
+    ]
+  }
+}

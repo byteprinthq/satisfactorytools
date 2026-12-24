@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "games": ["satisfactory"],
+  "closing": "stays",
+  "limits": {
+    "upload": { "type": "number", "min": 0, "max": 10000, "default": 0, "unit": "MB", "none": 0 },
+    "console": { "type": "switch", "default": true }
+  }
+}

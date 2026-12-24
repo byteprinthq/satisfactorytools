@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "kinds": [
+    { "id": "session_deleted", "group": "servers", "for": ["person", "event"], "on": true, "mail": false },
+    { "id": "game_replaced", "group": "servers", "for": ["person", "event"], "on": true, "mail": false },
+    { "id": "server_trusted", "group": "security", "for": ["person", "event"], "on": true, "mail": false }
+  ]
+}

@@ -1,0 +1,13 @@
+# Changelog
+
+## 1.0.0
+
+- First version: overview with warnings, first set-up (certificate, claim, sign in), saves with safety copies, settings, restart, console commands, list of mods.
+- Safety copies keep their number and size at once; a change whose copy does not fit is refused, and the panel's disk keeps free space.
+- A change ends within 200 seconds; deleting a big game goes on where it stopped.
+- A new owner of a server gets neither the stored password nor the old owner's copies.
+- Odd values in a mod's file or in the game's answers are left out. Commands with "|" are refused. The certificate line counts only when the game wrote it.
+- Older safety saves on the game server are removed, the newest five per game stay.
+- Folders with very many files are read without running out of memory. Deleting a server no longer stops other extensions from clearing up after it.
+- With Zrzur Bot, the owner hears when somebody else deletes a game, replaces the running one or trusts a new certificate.
+- Folders with 50,000 files need half the memory.
