@@ -2,6 +2,8 @@
 
 Everything a person who runs a Satisfactory dedicated server does in the game's Server Manager, from the panel, plus safety copies of the saves.
 
+Made by [Zrzur](https://zrzur.com), part of [Byteprint](https://github.com/byteprinthq): extensions and a new look for Pterodactyl v2.
+
 ![The overview of a Satisfactory server with the game, players, tier, phase, speed and time played](art/page.webp)
 
 This is not an official tool. It has nothing to do with Coffee Stain Studios. **It has not been tried with a real game server**: everything was run on a real
@@ -178,9 +180,14 @@ byp keeps the two tables (stored certificate, encrypted password, list of copies
     npm ci && npm run build      # types: npm run types, words: npm run words
     bash tests/run.sh <panel>    # every route on a test panel with a node; run.sh <panel> demo leaves a server to look at
 
+## Made by Zrzur
+
+This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
+Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
+
 ## Licence
 
-[PolyForm Perimeter 1.0.0](LICENSE). Copyright (c) 2026 Zrzur. In plain words (the licence itself is what counts):
+[PolyForm Perimeter 1.0.0](LICENSE). Copyright (c) 2026 [Zrzur](https://zrzur.com). In plain words (the licence itself is what counts):
 
 - You may use it for free, also on a panel you earn money with.
 - You may read the code, change it for yourself, and send changes back.
