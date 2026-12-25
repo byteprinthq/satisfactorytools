@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Each tab is a step the browser's back button takes back, and a link to a tab works while the page is open. Old links stay.
+- Changes that are not saved are no longer lost without a word: the page asks before a tab, a link or the back button leaves them.
+- With Roost 2.4 the tabs stand in one row with the other pages of the game.
+
 ## 1.0.0
 
 - First version: overview with warnings, first set-up (certificate, claim, sign in), saves with safety copies, settings, restart, console commands, list of mods.

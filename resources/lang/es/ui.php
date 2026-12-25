@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'leave' => 'Tus cambios no están guardados. ¿Salir de la página?',
     'menu' => 'Herramientas Satisfactory',
     'description' => 'Reclama el servidor, mira su estado y cuida sus partidas y ajustes.',
     'title' => 'Herramientas para Satisfactory',

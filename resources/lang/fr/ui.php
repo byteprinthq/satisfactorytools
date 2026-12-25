@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'leave' => 'Tes modifications ne sont pas enregistrées. Quitter la page ?',
     'menu' => 'Outils Satisfactory',
     'description' => 'Prendre le serveur en main, voir son état, gérer ses sauvegardes et réglages.',
     'title' => 'Outils pour Satisfactory',

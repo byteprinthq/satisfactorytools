@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'leave' => 'لم تُحفظ تغييراتك. هل تغادر الصفحة؟',
     'menu' => 'أدوات Satisfactory',
     'description' => 'امتلك الخادم وتابع حاله واعتنِ بحفظاته وإعداداته.',
     'title' => 'أدوات Satisfactory',

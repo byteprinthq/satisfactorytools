@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'leave' => 'You have unsaved changes. Leave this page?',
     'menu' => 'Tools for Satisfactory',
     'description' => 'Claim the server, see how it is, look after its saves and settings.',
     'title' => 'Tools for Satisfactory',

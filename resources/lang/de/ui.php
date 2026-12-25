@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'leave' => 'Deine Änderungen sind nicht gespeichert. Seite verlassen?',
     'menu' => 'Werkzeuge für Satisfactory',
     'description' => 'Server übernehmen, Zustand sehen, Spielstände und Einstellungen pflegen.',
     'title' => 'Werkzeuge für Satisfactory',

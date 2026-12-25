@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'leave' => '你的更改尚未保存。要离开页面吗？',
     'menu' => 'Satisfactory 工具',
     'description' => '认领服务器，查看状态，管理存档与设置。',
     'title' => 'Satisfactory 工具',

@@ -1,9 +1,10 @@
-import { Alert, Button, Checkbox, Select, Switch, toast } from '@pterodactyl/sdk';
+import { Alert, Button, Checkbox, Select, Switch, toast, useNavigationBlocker } from '@pterodactyl/sdk';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useState } from 'react';
 import { useApi, type Settings as Data } from './api';
 import { apart, Box, Field, Pending, Sure, Wrong } from './ui';
 import { useWords } from './words';
+import { sure as asking } from './address';
 
 type Value = boolean | number;
 
@@ -42,6 +43,7 @@ export function Settings() {
             done(data);
         },
     });
+    useNavigationBlocker(Object.keys(server).length > 0, { confirm: asking(t('leave')) });
     if (!list.data) return <Pending error={list.error} again={() => void list.refetch()} />;
     const data = list.data;
     const minutes = (seconds: number) => new Intl.NumberFormat(locale, { style: 'unit', unit: 'minute', unitDisplay: 'long', maximumFractionDigits: 1 }).format(seconds / 60);
