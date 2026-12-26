@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Every page of the panel starts faster: the addresses of Tools for Satisfactory are only read when somebody asks for them
+
 ## 1.0.1
 
 - Each tab is a step the browser's back button takes back, and a link to a tab works while the page is open. Old links stay.

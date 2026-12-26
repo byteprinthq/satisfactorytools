@@ -33,7 +33,10 @@ final class ToolsforSatisfactoryProvider extends ExtensionProvider
                 Setting::make('copies_mb', 'copies_mb', 2000, ['integer', 'between:100,100000'])->field('number')->label($say('copies_mb'))->help($say('copies_mb_help')),
                 Setting::make('days', 'days', 30, ['integer', 'between:1,365'])->field('number')->label($say('days'))->help($say('days_help')),
         ]));
-        $this->registerApiRoutes();
+        // Only for our own addresses: routes nobody asks for make every page of the panel slower.
+        if (OwnRoutes::needed($this->id())) {
+            $this->registerApiRoutes();
+        }
         // The menu of every server asks this: it goes along with the panel's own answer.
         Along::with($this->id(), fn (User $user, Server $server): array => ['fits' => $user->can('ext.satisfactorytools.view', $server) && ControlController::fits($server)]);
         // The rows go with the server by themselves; the copies are files and are cleared here.
